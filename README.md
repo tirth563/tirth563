@@ -181,3 +181,12 @@ I love contributing to open-source projects and solving real-world problems thro
 
 
 ⭐ Thanks for visiting my profile! Feel free to reach out for collaborations or discussions.
+
+
+
+
+
+
+Tirth Patel | CCNA & CCST Certified Networking Specialist 🛠️
+Technical Support professional with experience in network diagnostics, hardware/software troubleshooting, and customer education. Passionate about networking infrastructure, open-source tech, and solving real-world problems. 📍 Surat, India
+
