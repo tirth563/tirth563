@@ -1,5 +1,7 @@
 Hi there 👋, I'm Tirth Patel
 
+buymeacoffee.com/elo__563
+
 🔭 A Passionate IT Professional | Networking Enthusiast | Technical Support Specialist
 
 I'm a highly skilled and customer-focused IT professional with a proven track record in providing exceptional technical support and resolving complex issues. I thrive on leveraging my technical expertise, strong communication skills, and dedication to delivering outstanding customer service.
